@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WS = os.path.abspath(os.path.join(ROOT, "..", ".."))
-SHOTS = os.path.join(WS, "scratch", "middle-korean-app-shots")
+SHOTS = os.environ.get("SHOTS_DIR") or os.path.join(WS, "scratch", "middle-korean-app-shots")
 os.makedirs(SHOTS, exist_ok=True)
 
 
@@ -44,8 +44,13 @@ def overflow_check(page, label):
 
 
 def main():
-    httpd, port = serve()
-    base = f"http://127.0.0.1:{port}/"
+    live = os.environ.get("BASE_URL")
+    if live:
+        httpd, port = None, None
+        base = live if live.endswith("/") else live + "/"
+    else:
+        httpd, port = serve()
+        base = f"http://127.0.0.1:{port}/"
     errors = []
     results = {}
     with sync_playwright() as p:
@@ -265,7 +270,8 @@ def main():
         results["errors"] = errors
         print("CONSOLE/PAGE ERRORS:", json.dumps(errors, ensure_ascii=False))
         browser.close()
-    httpd.shutdown()
+    if httpd:
+        httpd.shutdown()
     print("RESULTS:", json.dumps(results, ensure_ascii=False))
 
 

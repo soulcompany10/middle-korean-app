@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "중등국어 5분 — 줄거리·어휘·문법 5분 학습",
+  "short_name": "중등국어 5분",
+  "description": "중1~중3 국어 교과서 수록 작품의 핵심 줄거리와 어휘, 문법 개념을 5분 만에 공부하고 스피드 퀴즈로 암기하는 중등 국어 학습 앱.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#F4F7FE",
+  "theme_color": "#3B62F6",
+  "categories": ["education", "book"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

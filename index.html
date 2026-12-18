@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>중등국어 5분 — 줄거리·어휘·문법 5분 학습</title>
+<meta name="description" content="중1~중3 국어 교과서 수록 작품의 핵심 줄거리와 필수 어휘, 문법 개념을 5분 만에 공부하고 스피드 퀴즈로 암기하는 중등 국어 학습 앱. 틀린 문제만 다시 풀기, 사진 찍어 오답 다시 풀기(프리미엄)까지.">
+<meta name="theme-color" content="#3B62F6">
+<meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/favicon.png" sizes="64x64">
+<link rel="icon" href="icons/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="국어5분">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+
+<div class="app-shell" id="appShell">
+  <header class="topbar" id="topbar"></header>
+
+  <main class="main" id="main" tabindex="-1"></main>
+
+  <nav class="tabbar" id="tabbar" aria-label="주요 메뉴">
+    <button class="tab-btn" type="button" data-action="tab" data-tab="home" aria-label="홈">
+      <span class="tab-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>
+      </span>
+      <span class="tab-label">홈</span>
+    </button>
+    <button class="tab-btn" type="button" data-action="tab" data-tab="quiz-setup" aria-label="스피드 퀴즈">
+      <span class="tab-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+      </span>
+      <span class="tab-label">스피드 퀴즈</span>
+    </button>
+    <button class="tab-btn" type="button" data-action="tab" data-tab="wrong" aria-label="오답노트">
+      <span class="tab-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z"/><path d="M9 9h6"/></svg>
+      </span>
+      <span class="tab-label">오답노트</span>
+      <span class="tab-badge" id="wrongBadge" hidden>0</span>
+    </button>
+    <button class="tab-btn" type="button" data-action="tab" data-tab="photo" aria-label="사진 오답 다시 풀기">
+      <span class="tab-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 1 2-2h2l1.4-2h5.2L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z"/><circle cx="12" cy="13" r="3.6"/></svg>
+      </span>
+      <span class="tab-label">사진 오답</span>
+      <span class="tab-premium" aria-hidden="true">AI</span>
+    </button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <div class="sheet-layer" id="sheetLayer" hidden>
+    <div class="sheet-backdrop" data-action="sheet-close"></div>
+    <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" tabindex="-1"></div>
+  </div>
+
+  <input type="file" id="photoInput" accept="image/*" capture="environment" hidden>
+</div>
+
+<script src="data.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

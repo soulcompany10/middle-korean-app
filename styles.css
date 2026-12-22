@@ -614,3 +614,22 @@ body[data-route="photo-result"] .main { padding-bottom: calc(24px + env(safe-are
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
 }
+
+/* ───── 표현법 20제 링크 ───── */
+.rhetoric-link {
+  display: flex; align-items: center; gap: 12px; margin-top: 18px; padding: 15px 16px;
+  background: #FFFFFF; border-radius: 20px; box-shadow: var(--shadow);
+  border: 1px solid var(--line); text-decoration: none; color: var(--ink);
+  transition: transform .12s ease;
+}
+.rhetoric-link:active { transform: scale(0.99); }
+.rhetoric-link .rl-ico {
+  flex: 0 0 auto; width: 42px; height: 42px; border-radius: 14px;
+  display: grid; place-items: center;
+  background: linear-gradient(150deg, #14213D, #2B4DE0); color: #fff;
+  font-size: 13px; font-weight: 800; letter-spacing: -0.02em;
+}
+.rhetoric-link .rl-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.rhetoric-link .rl-body strong { font-size: 15px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+.rhetoric-link .rl-body span { font-size: 12px; line-height: 1.45; color: var(--ink2); }
+.rhetoric-link .rl-go { flex: 0 0 auto; display: inline-flex; color: var(--ink3); }

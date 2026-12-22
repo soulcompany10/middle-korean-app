@@ -1,12 +1,13 @@
 /* 중등국어 5분 서비스 워커 — 앱 껍데기 오프라인 캐시
    HTML/JS/CSS 는 네트워크 우선(배포 즉시 반영), 이미지·폰트는 캐시 우선 */
-var CACHE = "middle-korean-app-v1";
+var CACHE = "middle-korean-app-v2";
 var ASSETS = [
   "./",
   "./index.html",
-  "./styles.css?v=1",
+  "./rhetoric-quiz.html",
+  "./styles.css?v=2",
   "./data.js?v=1",
-  "./app.js?v=1",
+  "./app.js?v=2",
   "./manifest.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png",

@@ -297,6 +297,12 @@
 
       premiumBannerHTML() +
 
+      '<a class="rhetoric-link" href="rhetoric-quiz.html">' +
+        '<span class="rl-ico" aria-hidden="true">문</span>' +
+        '<span class="rl-body"><strong>표현법 20제</strong><span>기초 문학 표현법 16선 + 5분 확인 단답 퀴즈</span></span>' +
+        '<span class="rl-go" aria-hidden="true">' + ICON.arrow + '</span>' +
+      '</a>' +
+
       '<footer class="home-foot">' +
         '<p><strong>수록 정보 안내</strong> 중1·중2는 2022 개정 교과서, 중3은 2026년 기준 2015 개정 교과서 목차로 정리했어요. 한 출판사에 교과서가 2종이면 대표 저자를 함께 표시해요.</p>' +
         '<p>줄거리·어휘 설명·퀴즈·해설은 모두 이 앱을 위해 새로 쓴 창작 콘텐츠이며, 교과서·자습서 문구를 옮기지 않았어요.</p>' +

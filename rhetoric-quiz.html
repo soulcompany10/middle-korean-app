@@ -1,0 +1,1126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>기초 문학 표현법 10분 완성</title>
+<meta name="description" content="고1 내신·학평 빈출 핵심 표현법 16선(한 줄 뜻·일상 예시·헷갈림 주의)과 비교표 3종, 20문항 주관식 단답 퀴즈를 풀고 바로 채점받는 학습 페이지.">
+<meta name="theme-color" content="#14213D">
+<meta name="color-scheme" content="light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="표현법 10분">
+<link rel="icon" href="icons/favicon.png" sizes="64x64">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+:root{
+  --navy:#14213D;
+  --navy2:#1F3864;
+  --blue:#3B62F6;
+  --blue-d:#2B4DE0;
+  --blue-soft:#EBF0FF;
+  --bg:#F4F7FE;
+  --card:#FFFFFF;
+  --ink:#18223A;
+  --ink2:#52607A;
+  --ink3:#8C97AD;
+  --line:#E5EAF5;
+  --line2:#EEF2FA;
+  --mint:#0E9F77;
+  --mint-soft:#E3F7EF;
+  --red:#D64545;
+  --red-soft:#FDECEC;
+  --amber:#B7791F;
+  --amber-soft:#FFF4DC;
+  --shadow:0 8px 26px rgba(24,34,58,.07);
+  --font:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "맑은 고딕", system-ui, "Segoe UI", Roboto, sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+[hidden]{display:none !important;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  min-height:100%;
+  background:
+    radial-gradient(900px 520px at 18% -8%, #E7ECFF 0%, rgba(231,236,255,0) 62%),
+    radial-gradient(760px 460px at 88% 108%, #E4F6F0 0%, rgba(228,246,240,0) 60%),
+    #EEF1F8;
+  color:var(--ink);
+  font-family:var(--font);
+  font-size:16px;
+  line-height:1.55;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+button, input{font:inherit;color:inherit;}
+button{cursor:pointer;}
+a{color:inherit;}
+:focus-visible{outline:3px solid rgba(59,98,246,.45);outline-offset:2px;}
+
+.page{
+  position:relative;
+  max-width:640px;
+  min-height:100dvh;
+  margin:0 auto;
+  background:var(--bg);
+  box-shadow:0 0 0 1px rgba(24,34,58,.04), 0 30px 80px rgba(24,34,58,.12);
+}
+
+/* ───── 히어로 ───── */
+.hero{
+  position:relative;
+  overflow:hidden;
+  padding:calc(16px + env(safe-area-inset-top)) 18px 18px;
+  color:#fff;
+  background:linear-gradient(150deg,#101A33 0%,#14213D 36%,#1F3864 70%,#2B4DE0 140%);
+  border-radius:0 0 28px 28px;
+}
+.hero::before{
+  content:"";position:absolute;right:-70px;top:-90px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,0) 68%);pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;right:26px;bottom:-70px;width:170px;height:170px;border-radius:50%;
+  background:radial-gradient(circle,rgba(122,90,248,.4),rgba(122,90,248,0) 70%);pointer-events:none;
+}
+.hero-top{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:10px;}
+.back-link{
+  display:inline-flex;align-items:center;gap:4px;text-decoration:none;
+  color:rgba(255,255,255,.85);font-size:12px;font-weight:700;
+  padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+}
+.hero-badge{
+  font-size:11px;font-weight:800;letter-spacing:.01em;color:#DCE6FF;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  padding:4px 9px;border-radius:999px;white-space:nowrap;
+}
+.hero-title{
+  position:relative;z-index:1;margin:15px 0 6px;
+  font-size:26px;line-height:1.28;font-weight:900;letter-spacing:-.035em;
+}
+.hero-title span{color:#FFD25E;}
+.hero-sub{position:relative;z-index:1;margin:0;font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.82);}
+.hero-stats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:15px;}
+.hs{
+  display:flex;align-items:baseline;justify-content:center;gap:5px;
+  padding:9px 8px;border-radius:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);
+}
+.hs strong{font-size:19px;font-weight:900;letter-spacing:-.02em;}
+.hs span{font-size:11.5px;font-weight:700;color:rgba(255,255,255,.78);}
+
+/* ───── 탭 ───── */
+.tabs{
+  position:sticky;top:0;z-index:40;
+  display:grid;grid-template-columns:1fr 1fr;gap:6px;
+  padding:8px 14px;
+  background:rgba(244,247,254,.93);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.tab{
+  appearance:none;-webkit-appearance:none;border:1px solid transparent;background:transparent;
+  border-radius:14px;height:44px;padding:0 8px;
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  font-family:inherit;font-size:14.5px;font-weight:800;letter-spacing:-.02em;color:var(--ink2);
+  transition:background .15s,color .15s,box-shadow .15s;
+}
+.tab.is-active{background:#fff;color:var(--navy);border-color:var(--line);box-shadow:0 4px 12px rgba(24,34,58,.08);}
+.tab-ico{width:18px;height:18px;flex:0 0 auto;}
+.tab-badge{font-size:10.5px;font-weight:800;line-height:1.3;background:var(--blue-soft);color:var(--blue-d);padding:2px 6px;border-radius:999px;}
+
+/* ───── 공통 ───── */
+.main{padding:14px 14px 24px;}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 2px 8px;}
+.sec-head h2{margin:0;font-size:16.5px;font-weight:900;letter-spacing:-.025em;color:var(--navy);}
+.sec-count{flex:0 0 auto;font-size:11.5px;font-weight:800;color:var(--navy2);background:#EAF0F7;border-radius:999px;padding:3px 9px;white-space:nowrap;}
+.sec-count.soft{background:#FFF4DC;color:#8A6210;}
+.sec-sub{margin:0 2px 10px;font-size:12.5px;line-height:1.5;color:var(--ink3);}
+
+/* ───── 개념 학습 ───── */
+.tools{display:flex;flex-direction:column;gap:8px;margin:2px 0 12px;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-ico{position:absolute;left:12px;width:18px;height:18px;color:var(--ink3);pointer-events:none;}
+#searchInput{
+  width:100%;height:46px;border-radius:14px;border:1.5px solid var(--line);background:#fff;
+  padding:0 14px 0 38px;font-family:inherit;font-size:14px;font-weight:600;color:var(--ink);
+  appearance:none;-webkit-appearance:none;
+  transition:border-color .15s, box-shadow .15s;
+}
+#searchInput::-webkit-search-cancel-button{-webkit-appearance:none;}
+#searchInput::placeholder{color:var(--ink3);font-weight:600;}
+#searchInput:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(59,98,246,.14);}
+.pair-btn{
+  appearance:none;-webkit-appearance:none;height:40px;border-radius:12px;
+  border:1.5px solid var(--line);background:#fff;
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  font-family:inherit;font-size:13px;font-weight:800;letter-spacing:-.01em;color:var(--ink2);
+  transition:border-color .15s,background .15s,color .15s;
+}
+.pair-dot{position:relative;display:inline-block;width:15px;height:15px;border-radius:5px;border:2px solid #C3CEE4;background:#fff;}
+.pair-btn[aria-pressed="true"]{border-color:var(--blue);color:var(--blue-d);background:var(--blue-soft);}
+.pair-btn[aria-pressed="true"] .pair-dot{background:var(--blue);border-color:var(--blue);}
+.pair-btn[aria-pressed="true"] .pair-dot::after{
+  content:"";position:absolute;left:3px;top:0px;width:5px;height:8px;
+  border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg);
+}
+.filter-note{
+  margin:0 0 10px;padding:9px 12px;border-radius:12px;
+  background:var(--amber-soft);border:1px solid #F0D9A0;
+  font-size:12px;font-weight:700;line-height:1.5;color:#7A5310;
+}
+.concept-list{display:flex;flex-direction:column;gap:9px;}
+.cc{
+  background:#fff;border-radius:18px;padding:13px 14px 12px;
+  border:1px solid rgba(229,234,245,.9);box-shadow:0 4px 14px rgba(24,34,58,.045);
+}
+.cc-head{display:flex;align-items:center;gap:8px;}
+.cc-num{font-size:11px;font-weight:800;line-height:1.3;color:var(--navy2);background:#EAF0F7;border-radius:8px;padding:3px 7px;}
+.cc-name{margin:0;font-size:17px;font-weight:900;letter-spacing:-.025em;color:var(--navy);}
+.cc-def{margin:5px 0 0;font-size:13.5px;font-weight:700;line-height:1.5;color:var(--navy2);}
+.cc-block{
+  display:flex;gap:8px;align-items:flex-start;
+  margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);
+  font-size:12.5px;line-height:1.55;
+}
+.cc-block .tag{flex:0 0 auto;margin-top:1px;padding:2px 6px;border-radius:6px;font-size:10px;font-weight:800;line-height:1.4;white-space:nowrap;}
+.cc-ex .tag{background:#E7F4EC;color:#1B6B43;}
+.cc-warn .tag{background:#FBEEEE;color:#9B2C2C;}
+.cc-block p{margin:0;color:var(--ink2);}
+.empty{
+  background:#fff;border-radius:18px;padding:24px 16px;text-align:center;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.empty strong{display:block;font-size:14.5px;color:var(--navy);}
+.empty p{margin:4px 0 0;font-size:12.5px;color:var(--ink2);}
+.compare-sec{margin-top:22px;}
+.compare-list{display:flex;flex-direction:column;gap:10px;}
+.cmp-card{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 4px 14px rgba(24,34,58,.045);}
+.cmp-title{
+  margin:0;padding:9px 14px;display:flex;align-items:center;gap:7px;
+  font-size:13.5px;font-weight:900;letter-spacing:-.01em;color:#fff;
+  background:linear-gradient(90deg,var(--navy) 0%,var(--navy2) 100%);
+}
+.cmp-ico{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:6px;background:rgba(255,255,255,.16);font-size:11px;font-weight:900;}
+.cmp-rows{padding:3px 12px 7px;}
+.cmp-row{display:grid;grid-template-columns:54px 1fr;gap:10px;align-items:start;padding:9px 0;}
+.cmp-row + .cmp-row{border-top:1px dashed var(--line);}
+.cmp-label{display:inline-flex;justify-content:center;align-items:center;height:24px;border-radius:8px;background:#EAF0F7;color:var(--navy2);font-size:11.5px;font-weight:800;}
+.cmp-text{margin:0;font-size:12.5px;line-height:1.55;color:var(--ink2);}
+
+/* ───── 20제 퀴즈 ───── */
+.quiz-head{padding:4px 2px 12px;scroll-margin-top:70px;}
+.quiz-title-row{display:flex;align-items:center;justify-content:space-between;gap:10px;}
+.quiz-title-row h2{margin:0;font-size:20px;font-weight:900;letter-spacing:-.03em;color:var(--navy);}
+.quiz-badge{flex:0 0 auto;font-size:11.5px;font-weight:800;color:var(--navy2);background:#EAF0F7;padding:4px 9px;border-radius:999px;white-space:nowrap;}
+.quiz-desc{margin:8px 0 0;font-size:13px;line-height:1.55;color:var(--ink2);font-weight:600;}
+.quiz-note{
+  margin:8px 0 0;padding:9px 12px;border-radius:12px;
+  background:#EAF1F8;border:1px solid #D5E0EE;
+  font-size:11.5px;line-height:1.55;color:var(--navy2);font-weight:600;
+}
+.result-panel{
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  margin:0 0 12px;padding:16px 18px;border-radius:22px;color:#fff;
+  background:linear-gradient(150deg,#101A33 0%,#1F3864 62%,#2B4DE0 140%);
+  box-shadow:0 16px 34px rgba(31,56,100,.26);
+  scroll-margin-top:70px;
+}
+.result-panel::after{
+  content:"";position:absolute;right:-46px;bottom:-64px;width:180px;height:180px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,210,94,.3),rgba(255,210,94,0) 70%);pointer-events:none;
+}
+.rp-score{display:flex;align-items:baseline;gap:2px;line-height:1;white-space:nowrap;position:relative;z-index:1;}
+.rp-score span{font-size:38px;font-weight:900;letter-spacing:-.03em;color:#FFD25E;}
+.rp-score small{font-size:14px;font-weight:800;color:rgba(255,255,255,.88);}
+.rp-text{flex:1;min-width:170px;position:relative;z-index:1;}
+.rp-msg{margin:0;font-size:14px;font-weight:800;line-height:1.45;}
+.rp-sub{margin:4px 0 0;font-size:12px;line-height:1.5;font-weight:600;color:rgba(255,255,255,.8);}
+.retry-banner{
+  margin:0 0 12px;padding:11px 13px;border-radius:14px;
+  background:var(--amber-soft);border:1px solid #F0D9A0;
+  font-size:12.5px;line-height:1.55;font-weight:600;color:#7A5310;
+}
+.retry-banner strong{font-weight:900;color:#5E3F05;}
+.quiz-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;}
+.q-item{
+  background:#fff;border-radius:18px;padding:13px;
+  border:1px solid rgba(229,234,245,.9);box-shadow:0 4px 14px rgba(24,34,58,.045);
+  scroll-margin-top:68px;scroll-margin-bottom:84px;
+  transition:border-color .15s,background .15s;
+}
+.q-item.correct{border-color:#9AD6BC;background:#FAFFFC;}
+.q-item.wrong{border-color:#EDB4B4;background:#FFFAFA;}
+.q-top{display:flex;gap:8px;align-items:flex-start;}
+.q-num{
+  flex:0 0 auto;width:26px;height:26px;border-radius:9px;
+  display:grid;place-items:center;line-height:1;
+  background:var(--navy);color:#fff;font-size:12px;font-weight:800;
+}
+.q-item.correct .q-num{background:#0E9F77;}
+.q-item.wrong .q-num{background:#D64545;}
+.q-text{margin:2px 0 0;font-size:14px;font-weight:600;line-height:1.55;color:var(--ink);cursor:text;}
+.q-src{font-weight:800;color:var(--navy2);}
+.q-row{display:flex;gap:7px;margin-top:9px;align-items:stretch;}
+.q-input{
+  flex:1;min-width:0;height:44px;border-radius:12px;border:1.5px solid #D5DEEF;background:#FAFBFE;
+  padding:0 12px;font-family:inherit;font-size:16px;font-weight:800;letter-spacing:-.01em;color:var(--navy);
+  appearance:none;-webkit-appearance:none;
+  transition:border-color .15s, box-shadow .15s, background .15s;
+}
+.q-input::placeholder{font-size:12.5px;font-weight:600;color:#A9B4C8;}
+.q-input:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 3px rgba(59,98,246,.14);}
+.q-input:disabled{opacity:1;-webkit-text-fill-color:currentColor;cursor:default;}
+.q-item.correct .q-input{border-color:#8FD1B6;background:#EFFAF5;color:#0B6B4B;}
+.q-item.wrong .q-input{border-color:#E9A3A3;background:#FFF3F3;color:#A12929;}
+.q-next{
+  flex:0 0 auto;height:44px;padding:0 11px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-family:inherit;font-size:12px;font-weight:800;white-space:nowrap;
+}
+.q-next:active{background:#F2F5FB;}
+.q-fb{display:flex;gap:8px;align-items:flex-start;margin-top:9px;padding:9px 11px;border-radius:12px;font-size:12px;line-height:1.55;}
+.q-fb.ok{background:var(--mint-soft);color:#0B6145;}
+.q-fb.no{background:var(--red-soft);color:#932A2A;}
+.q-ox{flex:0 0 auto;width:20px;height:20px;border-radius:7px;display:grid;place-items:center;font-size:12px;font-weight:900;color:#fff;}
+.q-fb.ok .q-ox{background:#0E9F77;}
+.q-fb.no .q-ox{background:#D64545;}
+.fb-body{flex:1;min-width:0;}
+.fb-line{margin:0;}
+.fb-ans strong{font-weight:900;}
+.fb-mine{opacity:.78;font-weight:600;}
+.fb-exp{margin-top:2px;opacity:.92;}
+.grade-note{margin:12px 4px 0;font-size:11px;line-height:1.55;color:var(--ink3);}
+.quiz-bar-wrap{
+  position:sticky;bottom:0;z-index:35;
+  display:flex;gap:8px;align-items:stretch;
+  margin:14px -14px 0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,rgba(244,247,254,0) 0%,rgba(244,247,254,.94) 32%,#F4F7FE 100%);
+}
+.btn{
+  appearance:none;-webkit-appearance:none;border:0;border-radius:14px;height:48px;padding:0 16px;
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  font-family:inherit;font-size:14.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;
+  transition:transform .12s, background .15s;
+}
+.btn:active{transform:scale(.98);}
+.btn.primary{flex:1;background:linear-gradient(135deg,#3B62F6,#2B4DE0);color:#fff;box-shadow:0 6px 16px -6px rgba(43,77,224,.6);}
+.btn.ghost{flex:0 0 auto;background:#fff;color:var(--ink2);border:1px solid var(--line);}
+.page-foot{margin:0;padding:0 14px calc(18px + env(safe-area-inset-bottom));text-align:center;font-size:11px;color:var(--ink3);}
+
+@media (max-width:370px){
+  .hero-title{font-size:23px;}
+  .q-next{padding:0 8px;font-size:11px;}
+  .btn{padding:0 12px;font-size:13.5px;}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{transition-duration:.001ms !important;animation-duration:.001ms !important;}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero" id="top">
+    <div class="hero-top">
+      <a class="back-link" href="./" aria-label="앱 처음 화면으로">← 앱으로</a>
+      <span class="hero-badge">고1 내신 · 학평 빈출</span>
+    </div>
+    <h1 class="hero-title">기초 문학 표현법 <span>10분 완성</span></h1>
+    <p class="hero-sub">핵심 표현법 16선 한눈에 정리 → 5분 확인 퀴즈</p>
+    <div class="hero-stats" aria-label="구성 요약">
+      <div class="hs"><strong>16</strong><span>표현법</span></div>
+      <div class="hs"><strong>3</strong><span>비교표</span></div>
+      <div class="hs"><strong>20</strong><span>단답 퀴즈</span></div>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="학습 탭">
+    <button class="tab is-active" id="tabLearn" type="button" role="tab" aria-selected="true" aria-controls="panelLearn" tabindex="0" data-tab="learn">
+      <svg class="tab-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/><path d="M8.5 7.5h7"/></svg>
+      개념 학습
+    </button>
+    <button class="tab" id="tabQuiz" type="button" role="tab" aria-selected="false" aria-controls="panelQuiz" tabindex="-1" data-tab="quiz">
+      <svg class="tab-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17v3Z"/><path d="M13.5 6.5l3 3"/><path d="M13 20h7"/></svg>
+      20제 퀴즈<span class="tab-badge" id="tabScore" hidden></span>
+    </button>
+  </nav>
+
+  <main class="main">
+
+    <!-- ───── 탭 1: 개념 학습 ───── -->
+    <section id="panelLearn" role="tabpanel" aria-labelledby="tabLearn">
+      <div class="tools">
+        <div class="search-box">
+          <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          <input id="searchInput" type="search" placeholder="표현법 · 뜻 · 예시 검색" autocomplete="off" spellcheck="false" aria-label="표현법 검색">
+        </div>
+        <button class="pair-btn" id="pairFilter" type="button" aria-pressed="false">
+          <span class="pair-dot" aria-hidden="true"></span>헷갈리는 쌍만 보기
+        </button>
+      </div>
+      <p class="filter-note" id="filterNote" hidden>헷갈리는 쌍에 묶인 4개(직유·은유·반어·역설)만 보여요. ‘상징 vs 비유’는 아래 비교표에 있어요.</p>
+
+      <div class="sec-head">
+        <h2>한눈에 끝내는 필수 표현법 16선</h2>
+        <span class="sec-count" id="conceptCount">16개</span>
+      </div>
+      <p class="sec-sub">한 줄 뜻 → 일상 예시 → 헷갈림 주의 포인트 순서로 읽어요.</p>
+      <div class="concept-list" id="conceptList"></div>
+      <div class="empty" id="conceptEmpty" hidden>
+        <strong>검색 결과가 없어요</strong>
+        <p>다른 낱말로 찾아보거나 검색어를 지워 보세요.</p>
+      </div>
+
+      <section class="compare-sec" id="compareSec" aria-labelledby="compareTitle">
+        <div class="sec-head">
+          <h2 id="compareTitle">헷갈리기 쉬운 비교 3종</h2>
+          <span class="sec-count soft">이 한 줄만 기억하자!</span>
+        </div>
+        <div class="compare-list" id="compareList"></div>
+      </section>
+    </section>
+
+    <!-- ───── 탭 2: 20제 퀴즈 ───── -->
+    <section id="panelQuiz" role="tabpanel" aria-labelledby="tabQuiz" hidden>
+      <div class="quiz-head" id="quizTop">
+        <div class="quiz-title-row">
+          <h2>5분 확인 퀴즈</h2>
+          <span class="quiz-badge">20문항 · 20점</span>
+        </div>
+        <p class="quiz-desc">문장·구절에 쓰인 표현법(개념) 이름만 한 가지씩 빈칸에 쓰세요. (문항당 1점 · 20점 만점)</p>
+        <p class="quiz-note">※ 20문항 모두 주관식 단답형입니다. ‘직유/직유법’처럼 ‘법’자 유무와 띄어쓰기는 정답으로 인정합니다.<br>14번은 ‘상관물’, 15번은 ‘구체화’처럼 줄여 쓴 이름도 인정해요.</p>
+      </div>
+
+      <div class="result-panel" id="resultPanel" hidden aria-live="polite">
+        <div class="rp-score"><span id="scoreNum">0</span><small> / 20점</small></div>
+        <div class="rp-text">
+          <p class="rp-msg" id="resultMsg"></p>
+          <p class="rp-sub" id="resultSub"></p>
+        </div>
+      </div>
+      <div class="retry-banner" id="retryBanner" hidden aria-live="polite"></div>
+
+      <ol class="quiz-list" id="quizList"></ol>
+
+      <p class="grade-note">채점 기준 — 개념 이름이 바르면 정답(1점). ‘직유/직유법’처럼 ‘법’자 유무·띄어쓰기는 허용. 14번은 ‘상관물’, 15번은 ‘구체화’도 인정.</p>
+
+      <div class="quiz-bar-wrap">
+        <button class="btn primary" id="btnGrade" type="button">전체 채점하기</button>
+        <button class="btn primary" id="btnRetry" type="button" hidden>틀린 문제만 다시 풀기</button>
+        <button class="btn ghost" id="btnReset" type="button">전체 초기화</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="page-foot">고1 문학 표현법 10분 완성 · 수업 배포용</footer>
+</div>
+
+<script>
+var RHETORIC_DATA = {
+  "concepts": [
+    {
+      "n": "01",
+      "name": "직유법",
+      "def": "'~처럼·~같이'로 빗대어 표현",
+      "ex": "동생이 번개처럼 달려왔다. / 그녀의 웃음은 꽃잎 같다.",
+      "warn": "'처럼·같이' 같은 연결어가 꼭 있어야 직유"
+    },
+    {
+      "n": "02",
+      "name": "은유법",
+      "def": "연결어 없이 'A는 B다'로 비유",
+      "ex": "내 마음은 호수요. / 경험은 최고의 스승이다.",
+      "warn": "연결어가 없고 '~다'로 끝나면 은유"
+    },
+    {
+      "n": "03",
+      "name": "의인법",
+      "def": "사람 아닌 것을 사람처럼 표현",
+      "ex": "꽃들이 웃으며 흔들린다. / 바람이 창문을 두드린다.",
+      "warn": "사람의 감정·행동이면 의인! (생명은 활유)"
+    },
+    {
+      "n": "04",
+      "name": "활유법",
+      "def": "무생물에 살아 있는 생명을 불어넣기",
+      "ex": "바위가 숨을 쉰다. / 풀벌레가 노래를 부른다.",
+      "warn": "'생명'을 주면 활유, '사람처럼'이면 의인"
+    },
+    {
+      "n": "05",
+      "name": "과장법",
+      "def": "실제보다 훨씬 크게·작게 부풀려 강조",
+      "ex": "배고파서 소 한 마리도 먹을 것 같다. / 백 번도 더 말했어!",
+      "warn": "누구나 알 만큼 사실과 차이가 나야 과장"
+    },
+    {
+      "n": "06",
+      "name": "반복법",
+      "def": "같은 말·구절을 되풀이해 강조",
+      "ex": "보고 싶다, 보고 싶다, 또 보고 싶다. / 산 너머 산, 산 너머 산.",
+      "warn": "비슷한 말이 아니라 '똑같은' 말의 반복"
+    },
+    {
+      "n": "07",
+      "name": "대조법",
+      "def": "반대되는 내용을 나란히 놓아 선명하게",
+      "ex": "형은 아침형, 나는 밤형. / 인생은 짧고 예술은 길다.",
+      "warn": "'반대'를 한 쌍으로 놓아 차이를 강조"
+    },
+    {
+      "n": "08",
+      "name": "반어법",
+      "def": "속마음과 반대로 말해 빈정·강조",
+      "ex": "늦게 온 친구에게 '아~주 일찍 왔네!' / 시험 망치고 '야, 잘했지?'",
+      "warn": "겉말과 속뜻이 '반대' — 말은 말처럼 됨"
+    },
+    {
+      "n": "09",
+      "name": "역설법",
+      "def": "겉은 모순, 속에 진리가 숨은 표현",
+      "ex": "'소리 없는 아우성' / '찬란한 슬픔의 봄'",
+      "warn": "말 자체가 안 되지만 속뜻이 통하면 역설"
+    },
+    {
+      "n": "10",
+      "name": "설의법",
+      "def": "답이 뻔한 것을 질문으로 던져 강조",
+      "ex": "누가 그걸 모를까? / 이게 어찌 감동이 아니랴!",
+      "warn": "대답을 바라지 않는 질문이면 설의"
+    },
+    {
+      "n": "11",
+      "name": "도치법",
+      "def": "말의 순서를 뒤집어 강조·생동감",
+      "ex": "나를 불렀다, 그가. / 가지 않았다, 나는.",
+      "warn": "어순을 일부러 바꾸면 도치 (운율·강조)"
+    },
+    {
+      "n": "12",
+      "name": "영탄법",
+      "def": "감탄사·감탄형 어미로 감정을 격하게",
+      "ex": "아, 봄이 왔구나! / 어찌 이리 아름다운가!",
+      "warn": "'아·오' + '~구나·~로다' 같은 감탄 표현"
+    },
+    {
+      "n": "13",
+      "name": "감정이입",
+      "def": "화자의 감정을 자연에 옮겨 느끼기",
+      "ex": "슬픈 날엔 버들도 하늘거리는 듯 보인다. / 기쁘니 하늘까지 높아 보인다.",
+      "warn": "자연은 그대로, 내 감정이 '옮아가' 보임"
+    },
+    {
+      "n": "14",
+      "name": "객관적 상관물",
+      "def": "화자 감정 대신 내세운 사물·풍경",
+      "ex": "이별의 슬픔 → 창밖에 지는 꽃잎 / 기다림 → 초인종 소리",
+      "warn": "감정을 '대신하는' 사물 → 시마다 뜻이 달라짐"
+    },
+    {
+      "n": "15",
+      "name": "추상적 관념의 구체화",
+      "def": "안 보이는 시간·감정을 만질 수 있는 것으로",
+      "ex": "'동짓달 기나긴 밤을 한 허리를 버혀 내어' (황진이) / '그리움이 한 자루 쌓인다'",
+      "warn": "추상 → 눈에 보이는 구체물로 바뀌면 정답!"
+    },
+    {
+      "n": "16",
+      "name": "주관적 변용",
+      "def": "자연·현실을 화자 감정대로 바꿔 표현",
+      "ex": "이별한 날, 우는 듯 지는 꽃 / 고향 떠난 이에겐 하늘이 더 시리게 파랗다",
+      "warn": "'있는 그대로'가 아니라 화자 눈에 다르게 보임"
+    }
+  ],
+  "compare": [
+    {
+      "title": "직유 vs 은유",
+      "rows": [
+        {
+          "label": "직유",
+          "text": "'~처럼·~같이' 연결어로 1:1 비교  ·  예) 내 마음은 호수처럼 넓다"
+        },
+        {
+          "label": "은유",
+          "text": "연결어 없이 'A는 B다'로 바로 비유  ·  예) 내 마음은 호수다"
+        }
+      ]
+    },
+    {
+      "title": "반어 vs 역설",
+      "rows": [
+        {
+          "label": "반어",
+          "text": "속마음과 반대로 말하기 — 겉말은 말이 됨  ·  예) 늦었는데 '아~주 일찍 왔네!'"
+        },
+        {
+          "label": "역설",
+          "text": "겉은 모순, 속에 진리 — 말 자체가 안 됨  ·  예) '소리 없는 아우성'"
+        }
+      ]
+    },
+    {
+      "title": "상징 vs 비유",
+      "rows": [
+        {
+          "label": "비유",
+          "text": "원관념과 보조관념이 1:1로 짝  ·  예) 내 마음 = 호수"
+        },
+        {
+          "label": "상징",
+          "text": "원관념을 숨기고 보조관념만 → 1:다로 열림  ·  예) 비둘기 = 평화·희망·자유, 겨울밤 = 시련·고독"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "src": "\"그녀의 목소리는 종소리처럼 맑았다.\"",
+      "ans": "직유법",
+      "exp": "'처럼'으로 목소리를 종소리에 1:1로 빗댐",
+      "accept": []
+    },
+    {
+      "src": "\"내 친구는 나의 우산이다.\"",
+      "ans": "은유법",
+      "exp": "연결어 없이 'A는 B다'로 바로 빗댐",
+      "accept": []
+    },
+    {
+      "src": "\"아침마다 창문을 두드리는 햇살이 나를 깨운다.\"",
+      "ans": "의인법",
+      "exp": "햇살이 '두드리고 깨우는' 사람의 행동을 함",
+      "accept": []
+    },
+    {
+      "src": "\"바위가 숨을 쉰다.\"",
+      "ans": "활유법",
+      "exp": "무생물인 바위에 '숨'이라는 생명을 불어넣음",
+      "accept": []
+    },
+    {
+      "src": "\"배가 고파서 소 한 마리도 먹을 것 같다.\"",
+      "ans": "과장법",
+      "exp": "실제보다 훨씬 크게 표현해 강조함",
+      "accept": []
+    },
+    {
+      "src": "\"보고 싶다, 보고 싶다, 또 보고 싶다.\"",
+      "ans": "반복법",
+      "exp": "'보고 싶다'를 되풀이해 리듬·강조",
+      "accept": []
+    },
+    {
+      "src": "\"형은 아침형, 나는 밤형이다.\"",
+      "ans": "대조법",
+      "exp": "반대되는 '아침형·밤형'을 나란히 놓음",
+      "accept": []
+    },
+    {
+      "src": "\"죽어도 아니 눈물 흘리우리다.\" (김소월, 「진달래꽃」)",
+      "ans": "반어법",
+      "exp": "속마음과 반대로 '눈물 흘리우리다'라고 말함",
+      "accept": []
+    },
+    {
+      "src": "\"소리 없는 아우성\"",
+      "ans": "역설법",
+      "exp": "겉은 모순('소리 없는 아우성'), 속에 진리",
+      "accept": []
+    },
+    {
+      "src": "\"누가 그 마음을 모르겠는가?\"",
+      "ans": "설의법",
+      "exp": "답이 뻔한 것을 질문으로 던져 강조",
+      "accept": [
+        "수사의문문",
+        "수사의문"
+      ]
+    },
+    {
+      "src": "\"피었다, 운동장 가에 벚꽃이.\"",
+      "ans": "도치법",
+      "exp": "'벚꽃이 피었다'를 순서를 뒤집어 강조",
+      "accept": []
+    },
+    {
+      "src": "\"아, 봄이 왔구나!\"",
+      "ans": "영탄법",
+      "exp": "'아'와 '~구나'로 감탄의 감정을 드러냄",
+      "accept": [
+        "감탄",
+        "감탄법"
+      ]
+    },
+    {
+      "src": "\"슬픈 날엔 버들도 하늘거리는 듯 보인다.\"",
+      "ans": "감정이입",
+      "exp": "화자의 슬픔이 버들의 모습에 옮아가 보임",
+      "accept": [
+        "감정이입법"
+      ]
+    },
+    {
+      "src": "슬픔 대신 \"지는 꽃잎\"만 내세웠다. \"지는 꽃잎\"",
+      "ans": "객관적 상관물",
+      "exp": "슬픔 대신 내세운 사물 '지는 꽃잎'",
+      "accept": [
+        "상관물"
+      ]
+    },
+    {
+      "src": "\"동짓달 기나긴 밤을 한 허리를 버혀 내어…\" (황진이)",
+      "ans": "추상적 관념의 구체화",
+      "exp": "안 보이는 '긴 밤'을 '한 허리'로 잘라 냄",
+      "accept": [
+        "구체화",
+        "관념의구체화",
+        "추상적관념구체화",
+        "추상적관념의형상화",
+        "추상적관념형상화",
+        "형상화"
+      ]
+    },
+    {
+      "src": "\"고향을 떠난 날, 하늘이 더 시리게 파랗게 보였다.\"",
+      "ans": "주관적 변용",
+      "exp": "하늘을 화자의 슬픔에 따라 다르게 표현",
+      "accept": []
+    },
+    {
+      "src": "\"경험은 최고의 스승이다.\"",
+      "ans": "은유법",
+      "exp": "'경험은 스승이다', 연결어 없는 비유",
+      "accept": []
+    },
+    {
+      "src": "\"겨울밤\"은 시련과 고독을 뜻한다. 이때 \"겨울밤\"",
+      "ans": "상징",
+      "exp": "원관념을 숨기고 '겨울밤'만으로 1:다 열기",
+      "accept": []
+    },
+    {
+      "src": "\"찬란한 슬픔의 봄\"",
+      "ans": "역설법",
+      "exp": "'찬란한'과 '슬픔'의 모순 속에 진리",
+      "accept": []
+    },
+    {
+      "src": "\"동생은 번개처럼 달려왔다.\"",
+      "ans": "직유법",
+      "exp": "'처럼'으로 동생을 번개에 1:1로 빗댐",
+      "accept": []
+    }
+  ]
+};
+
+(function () {
+  "use strict";
+
+  var DATA = RHETORIC_DATA;
+  var CONCEPTS = DATA.concepts;
+  var COMPARE = DATA.compare;
+  var QUESTIONS = DATA.questions;
+  var TOTAL = QUESTIONS.length;
+  var STORE_KEY = "rhetoric-g1:v1:state";
+  var PAIR_IDS = { "01": 1, "02": 1, "08": 1, "09": 1 };
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function prefersReduced() {
+    try { return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches; }
+    catch (e) { return false; }
+  }
+  function blankAnswers() {
+    var a = []; for (var i = 0; i < TOTAL; i++) a.push(""); return a;
+  }
+  function blankResults() {
+    var a = []; for (var i = 0; i < TOTAL; i++) a.push(null); return a;
+  }
+
+  /* ───── 유연 채점: 공백·문장부호 제거, ‘법’자 유무·줄임말 허용 ───── */
+  function normAnswer(s) {
+    if (s == null) return "";
+    var t = String(s).toLowerCase().replace(/[^가-힣ㄱ-ㅎㅏ-ㅣa-z0-9]/g, "");
+    t = t.replace(/(입니다|이에요|예요|이다|임)$/, "");
+    t = t.replace(/(표현법|수사법|기법)$/, "");
+    t = t.replace(/법$/, "");
+    return t;
+  }
+  function isCorrect(i, value) {
+    var n = normAnswer(value);
+    if (!n) return false;
+    var q = QUESTIONS[i];
+    var list = [q.ans].concat(q.accept || []);
+    for (var k = 0; k < list.length; k++) {
+      if (normAnswer(list[k]) === n) return true;
+    }
+    return false;
+  }
+
+  /* ───── 상태 ───── */
+  var state = {
+    answers: blankAnswers(),
+    results: blankResults(),   // null(미채점/다시 풀기) | true(O) | false(X)
+    graded: false,
+    retrying: false,
+    lastScore: null,
+    lastWrong: []
+  };
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORE_KEY, JSON.stringify({
+        v: 1,
+        answers: state.answers,
+        results: state.results,
+        graded: state.graded,
+        retrying: state.retrying,
+        lastScore: state.lastScore,
+        lastWrong: state.lastWrong
+      }));
+    } catch (e) {}
+  }
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(STORE_KEY);
+      if (!raw) return;
+      var d = JSON.parse(raw);
+      if (!d || typeof d !== "object") return;
+      if (d.answers && d.answers.length === TOTAL) {
+        for (var i = 0; i < TOTAL; i++) state.answers[i] = (typeof d.answers[i] === "string") ? d.answers[i] : "";
+      }
+      if (d.results && d.results.length === TOTAL) {
+        for (var j = 0; j < TOTAL; j++) state.results[j] = (d.results[j] === true || d.results[j] === false) ? d.results[j] : null;
+      }
+      state.graded = !!d.graded;
+      state.retrying = !!d.retrying;
+      state.lastScore = (typeof d.lastScore === "number") ? d.lastScore : null;
+      state.lastWrong = Object.prototype.toString.call(d.lastWrong) === "[object Array]" ? d.lastWrong : [];
+      if (state.graded) {
+        var all = true;
+        for (var k = 0; k < TOTAL; k++) { if (state.results[k] === null) { all = false; break; } }
+        if (!all) state.graded = false;
+      }
+    } catch (e) {}
+  }
+  function clearStored() {
+    try { localStorage.removeItem(STORE_KEY); } catch (e) {}
+  }
+
+  /* ───── 개념 학습 렌더 ───── */
+  function conceptCardHTML(c, idx) {
+    return '<article class="cc" data-idx="' + idx + '">' +
+      '<div class="cc-head"><span class="cc-num">' + esc(c.n) + '</span><h3 class="cc-name">' + esc(c.name) + '</h3></div>' +
+      '<p class="cc-def">' + esc(c.def) + '</p>' +
+      '<div class="cc-block cc-ex"><span class="tag">일상 예시</span><p>' + esc(c.ex) + '</p></div>' +
+      '<div class="cc-block cc-warn"><span class="tag">헷갈림 주의</span><p>' + esc(c.warn) + '</p></div>' +
+    '</article>';
+  }
+  function compareHTML() {
+    return COMPARE.map(function (cp) {
+      return '<div class="cmp-card">' +
+        '<h3 class="cmp-title"><span class="cmp-ico" aria-hidden="true">≠</span>' + esc(cp.title) + '</h3>' +
+        '<div class="cmp-rows">' +
+          cp.rows.map(function (r) {
+            return '<div class="cmp-row"><span class="cmp-label">' + esc(r.label) + '</span><p class="cmp-text">' + esc(r.text) + '</p></div>';
+          }).join("") +
+        '</div>' +
+      '</div>';
+    }).join("");
+  }
+  function renderConcepts() {
+    var q = ($("searchInput").value || "").trim().toLowerCase();
+    var pairOnly = $("pairFilter").getAttribute("aria-pressed") === "true";
+    var shown = [];
+    for (var i = 0; i < CONCEPTS.length; i++) {
+      var c = CONCEPTS[i];
+      if (pairOnly && !PAIR_IDS[c.n]) continue;
+      if (q) {
+        var hay = (c.n + " " + c.name + " " + c.def + " " + c.ex + " " + c.warn).toLowerCase();
+        if (hay.indexOf(q) === -1) continue;
+      }
+      shown.push({ c: c, i: i });
+    }
+    $("conceptList").innerHTML = shown.map(function (x) { return conceptCardHTML(x.c, x.i); }).join("");
+    $("conceptCount").textContent = shown.length + "개";
+    $("conceptEmpty").hidden = shown.length !== 0;
+    $("filterNote").hidden = !pairOnly;
+  }
+
+  /* ───── 퀴즈 렌더 ───── */
+  function qItemHTML(q, i) {
+    var n = i + 1;
+    var isLast = i === TOTAL - 1;
+    return '<li class="q-item" id="qi' + n + '" data-i="' + i + '">' +
+      '<div class="q-top">' +
+        '<span class="q-num" aria-hidden="true">' + n + '</span>' +
+        '<label class="q-text" for="q' + n + '"><span class="q-src">' + esc(q.src) + '</span>에 쓰인 표현법은?</label>' +
+      '</div>' +
+      '<div class="q-row">' +
+        '<input class="q-input" id="q' + n + '" data-i="' + i + '" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="' + (isLast ? "done" : "next") + '" placeholder="표현법 이름만 쓰세요" aria-label="' + n + '번 문제 답">' +
+        (isLast ? "" : '<button class="q-next" type="button" data-next="' + (i + 1) + '" aria-label="' + (n + 1) + '번 문제로 이동">다음 ↓</button>') +
+      '</div>' +
+      '<div class="q-fb" id="fb' + n + '" hidden></div>' +
+    '</li>';
+  }
+
+  function feedbackHTML(i, ok) {
+    var q = QUESTIONS[i];
+    var user = (state.answers[i] || "").trim();
+    var html = '<span class="q-ox" aria-hidden="true">' + (ok ? "O" : "X") + '</span><div class="fb-body">';
+    if (ok) {
+      html += '<p class="fb-line fb-ans">정답 <strong>' + esc(q.ans) + '</strong></p>';
+    } else {
+      html += '<p class="fb-line fb-ans">정답 <strong>' + esc(q.ans) + '</strong> <span class="fb-mine">· 내 답: ' + (user ? esc(user) : "비어 있음") + '</span></p>';
+    }
+    html += '<p class="fb-line fb-exp">' + esc(q.exp) + '</p></div>';
+    return html;
+  }
+
+  function paintQuestion(i) {
+    var item = $("qi" + (i + 1));
+    var input = $("q" + (i + 1));
+    var fb = $("fb" + (i + 1));
+    var nextBtn = item.querySelector(".q-next");
+    var res = state.results[i];
+    item.classList.remove("correct");
+    item.classList.remove("wrong");
+    input.value = state.answers[i] || "";
+    if (res === true || res === false) {
+      item.classList.add(res ? "correct" : "wrong");
+      input.disabled = true;
+      if (nextBtn) nextBtn.hidden = true;
+      fb.innerHTML = feedbackHTML(i, res);
+      fb.className = "q-fb " + (res ? "ok" : "no");
+      fb.hidden = false;
+    } else {
+      input.disabled = false;
+      if (nextBtn) nextBtn.hidden = false;
+      fb.hidden = true;
+      fb.innerHTML = "";
+      fb.className = "q-fb";
+    }
+  }
+
+  function scoreMessage(score) {
+    if (score === TOTAL) return "만점이에요! 16선을 완벽하게 익혔어요.";
+    if (score >= 17) return "아주 잘했어요! 틀린 문제만 한 번 더 확인해요.";
+    if (score >= 12) return "절반 넘게 맞혔어요. 틀린 문제만 다시 풀어 봐요.";
+    if (score >= 6) return "조금만 더! 개념 카드에서 헷갈린 표현법을 다시 보고 와요.";
+    return "개념 학습 탭에서 16선을 먼저 훑어보고 다시 도전해요.";
+  }
+
+  function updateSummary() {
+    var rp = $("resultPanel");
+    var rb = $("retryBanner");
+    var badge = $("tabScore");
+    var btnGrade = $("btnGrade");
+    var btnRetry = $("btnRetry");
+
+    if (state.graded) {
+      var score = 0, wrong = [];
+      for (var i = 0; i < TOTAL; i++) {
+        if (state.results[i] === true) score++;
+        else if (state.results[i] === false) wrong.push(i + 1);
+      }
+      state.lastScore = score;
+      state.lastWrong = wrong;
+      rp.hidden = false;
+      $("scoreNum").textContent = String(score);
+      $("resultMsg").textContent = scoreMessage(score);
+      $("resultSub").textContent = wrong.length
+        ? "틀린 문제: " + wrong.join(", ") + "번"
+        : "틀린 문제가 없어요.";
+      rb.hidden = true;
+      btnGrade.hidden = true;
+      btnRetry.hidden = !(wrong.length > 0);
+      btnRetry.textContent = "틀린 문제만 다시 풀기 (" + wrong.length + ")";
+    } else if (state.retrying) {
+      rp.hidden = true;
+      rb.hidden = false;
+      rb.innerHTML = "지난 점수 <strong>" + (state.lastScore == null ? "-" : state.lastScore + " / 20점") +
+        "</strong> · 틀린 문제 <strong>" + state.lastWrong.length + "개</strong>만 다시 풀어요. 답을 고치고 <strong>전체 채점하기</strong>를 누르세요.";
+      btnGrade.hidden = false;
+      btnGrade.textContent = "전체 채점하기";
+      btnRetry.hidden = true;
+    } else {
+      rp.hidden = true;
+      rb.hidden = true;
+      btnGrade.hidden = false;
+      btnGrade.textContent = "전체 채점하기";
+      btnRetry.hidden = true;
+    }
+
+    if (state.lastScore != null && (state.graded || state.retrying)) {
+      badge.hidden = false;
+      badge.textContent = state.lastScore + "/20";
+    } else {
+      badge.hidden = true;
+      badge.textContent = "";
+    }
+  }
+
+  function scrollToEl(el, block) {
+    if (!el || !el.scrollIntoView) return;
+    try { el.scrollIntoView({ behavior: prefersReduced() ? "auto" : "smooth", block: block || "start" }); }
+    catch (e) { el.scrollIntoView(); }
+  }
+  function focusInput(inp) {
+    var item = inp.closest ? inp.closest(".q-item") : null;
+    scrollToEl(item || inp, "center");
+    try { inp.focus({ preventScroll: true }); } catch (e) { try { inp.focus(); } catch (e2) {} }
+  }
+  function focusEnabledFrom(start) {
+    for (var k = start; k < TOTAL; k++) {
+      var inp = $("q" + (k + 1));
+      if (inp && !inp.disabled) { focusInput(inp); return true; }
+    }
+    return false;
+  }
+
+  /* ───── 동작 ───── */
+  function gradeAll() {
+    for (var i = 0; i < TOTAL; i++) {
+      var input = $("q" + (i + 1));
+      if (!input.disabled) state.answers[i] = input.value;
+    }
+    for (var j = 0; j < TOTAL; j++) {
+      state.results[j] = isCorrect(j, state.answers[j]);
+    }
+    state.graded = true;
+    state.retrying = false;
+    saveState();
+    for (var k = 0; k < TOTAL; k++) paintQuestion(k);
+    updateSummary();
+    saveState();
+    scrollToEl($("resultPanel"), "start");
+  }
+
+  function retryWrong() {
+    if (!state.graded) return;
+    for (var i = 0; i < TOTAL; i++) {
+      if (state.results[i] === false) {
+        state.results[i] = null;
+        state.answers[i] = "";
+      }
+    }
+    state.graded = false;
+    state.retrying = true;
+    saveState();
+    for (var k = 0; k < TOTAL; k++) paintQuestion(k);
+    updateSummary();
+    focusEnabledFrom(0);
+  }
+
+  function resetAll() {
+    state.answers = blankAnswers();
+    state.results = blankResults();
+    state.graded = false;
+    state.retrying = false;
+    state.lastScore = null;
+    state.lastWrong = [];
+    clearStored();
+    for (var k = 0; k < TOTAL; k++) paintQuestion(k);
+    updateSummary();
+    scrollToEl($("quizTop"), "start");
+  }
+
+  /* ───── 탭 ───── */
+  function setTab(name, noScroll) {
+    var quizOn = name === "quiz";
+    var tabLearn = $("tabLearn"), tabQuiz = $("tabQuiz");
+    tabLearn.classList.toggle("is-active", !quizOn);
+    tabQuiz.classList.toggle("is-active", quizOn);
+    tabLearn.setAttribute("aria-selected", quizOn ? "false" : "true");
+    tabQuiz.setAttribute("aria-selected", quizOn ? "true" : "false");
+    tabLearn.tabIndex = quizOn ? -1 : 0;
+    tabQuiz.tabIndex = quizOn ? 0 : -1;
+    $("panelLearn").hidden = quizOn;
+    $("panelQuiz").hidden = !quizOn;
+    try { if (!noScroll) history.replaceState(null, "", quizOn ? "#quiz" : "#learn"); } catch (e) {}
+    if (!noScroll) window.scrollTo(0, 0);
+  }
+
+  /* ───── 이벤트 ───── */
+  function bindEvents() {
+    $("tabLearn").addEventListener("click", function () { setTab("learn"); });
+    $("tabQuiz").addEventListener("click", function () { setTab("quiz"); });
+    document.querySelector(".tabs").addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      var quizOn = !$("panelQuiz").hidden;
+      var next = (e.key === "ArrowRight") ? !quizOn : quizOn;
+      setTab(next ? "quiz" : "learn");
+      (next ? $("tabQuiz") : $("tabLearn")).focus();
+    });
+
+    $("searchInput").addEventListener("input", renderConcepts);
+    $("pairFilter").addEventListener("click", function () {
+      var on = this.getAttribute("aria-pressed") === "true";
+      this.setAttribute("aria-pressed", on ? "false" : "true");
+      renderConcepts();
+    });
+
+    $("quizList").addEventListener("input", function (e) {
+      var t = e.target;
+      if (!t || !t.classList || !t.classList.contains("q-input")) return;
+      if (t.disabled) return;
+      var i = Number(t.getAttribute("data-i"));
+      state.answers[i] = t.value;
+      saveState();
+    });
+    $("quizList").addEventListener("keydown", function (e) {
+      if (e.key !== "Enter") return;
+      var t = e.target;
+      if (!t || !t.classList || !t.classList.contains("q-input")) return;
+      e.preventDefault();
+      var i = Number(t.getAttribute("data-i"));
+      if (i >= TOTAL - 1) { if (!state.graded) gradeAll(); return; }
+      // 다음 입력칸으로 이동, 뒤에 남은 입력칸이 없으면 바로 전체 채점
+      if (!focusEnabledFrom(i + 1)) { if (!state.graded) gradeAll(); }
+    });
+    $("quizList").addEventListener("click", function (e) {
+      var btn = e.target.closest ? e.target.closest(".q-next") : null;
+      if (!btn) return;
+      focusEnabledFrom(Number(btn.getAttribute("data-next")));
+    });
+
+    $("btnGrade").addEventListener("click", gradeAll);
+    $("btnRetry").addEventListener("click", retryWrong);
+    $("btnReset").addEventListener("click", resetAll);
+  }
+
+  /* ───── 시작 ───── */
+  function init() {
+    loadState();
+    $("conceptList").innerHTML = "";
+    renderConcepts();
+    $("compareList").innerHTML = compareHTML();
+    $("quizList").innerHTML = QUESTIONS.map(qItemHTML).join("");
+    for (var i = 0; i < TOTAL; i++) paintQuestion(i);
+    updateSummary();
+    setTab(location.hash === "#quiz" ? "quiz" : "learn", true);
+    bindEvents();
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+
+  // PWA 호환: 저장소의 서비스 워커(오프라인 캐시)를 그대로 사용
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      try { navigator.serviceWorker.register("sw.js").catch(function () {}); } catch (e) {}
+    });
+  }
+})();
+</script>
+</body>
+</html>
